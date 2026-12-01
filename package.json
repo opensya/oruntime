@@ -1,0 +1,55 @@
+{
+  "name": "oruntime",
+  "version": "2.0.0",
+  "description": "Small runtime compatibility primitives for modern JavaScript runtimes.",
+  "main": "./dist/core/index.js",
+  "types": "./dist/core/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    }
+  },
+  "scripts": {
+    "play:dev": "pnpm --filter playground dev",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .tmp/test/tests/*.test.js"
+  },
+  "keywords": [
+    "runtime",
+    "node",
+    "bun",
+    "deno",
+    "workerd",
+    "cross-runtime"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.14.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.14.0",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/css": "^2.0.1",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.1",
+    "@eslint/markdown": "^8.0.3",
+    "@types/lodash": "^4.17.26",
+    "@types/node": "^26.6.5",
+    "eslint": "^10.13.0",
+    "eslint-plugin-vue": "^10.11.1",
+    "globals": "^17.13.0",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.71.2"
+  },
+  "dependencies": {}
+}

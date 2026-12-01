@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*";
+
+@theme {
+  --color-blue-50: #e7f3ff;
+  --color-blue-100: #d3e8ff;
+  --color-blue-200: #b0d4ff;
+  --color-blue-300: #81b8ff;
+  --color-blue-400: #4f8dff;
+  --color-blue-500: #2865ff;
+  --color-blue-600: #0437ff;
+  --color-blue-700: #002fff;
+  --color-blue-800: #002ee6;
+  --color-blue-900: #0b2da4;
+  --color-blue-950: #07185f;
+}
+
+@layer base {
+  html {
+    font-size: 14.5px;
+    line-height: 1.25;
+  }
+}
+
+:root {
+  --ui-radius: 0.5rem;
+  --ui-header-height: 2.5rem;
+}
+
+:root,
+.light {
+  --ui-bg: var(--ui-color-neutral-50);
+  --ui-bg-muted: var(--ui-color-neutral-100);
+  --ui-text-inverted: var(--ui-color-neutral-50);
+}
+
+.dark {
+  --ui-bg-inverted: var(--ui-color-neutral-50);
+  --ui-text-highlighted: var(--ui-color-neutral-50);
+  --ui-border-inverted: var(--ui-color-neutral-50);
+  --ui-bg: var(--ui-color-neutral-900);
+  --ui-bg-muted: var(--ui-color-neutral-800);
+  --ui-text-inverted: var(--ui-color-neutral-900);
+}
