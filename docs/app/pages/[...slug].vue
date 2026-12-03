@@ -67,7 +67,8 @@ defineOgImage("Docs", { title, description, headline: headline.value });
   <UPage
     v-if="page"
     :ui="{
-      center: 'lg:max-w-3xl mx-auto',
+      center: 'lg:max-w-3xl mx-auto lg:mt-25',
+      right: 'lg:mt-16',
     }"
   >
     <UPageHeader

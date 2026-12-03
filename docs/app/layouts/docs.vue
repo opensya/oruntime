@@ -1,19 +1,21 @@
 <script setup lang="ts">
 import type { ContentNavigationItem } from "@nuxt/content";
+import cloneDeep from "lodash/cloneDeep";
 
-const navigation = inject<Ref<ContentNavigationItem[]>>("navigation");
+const _navigation = inject<Ref<ContentNavigationItem[]>>("navigation");
 
-const n2 = computed(() => {
-  if (!navigation) return [];
+const navigation = computed(() => {
+  if (!_navigation) return [];
 
   const items = [];
 
-  for (const item of navigation.value) {
+  for (const _item of _navigation.value) {
+    const item = cloneDeep(_item);
+
     if (item.children) {
       item.children = item.children.map((child) => ({
-        ...child,
-        icon: "i-lucide-minus",
-        isChild: true,
+        ...cloneDeep(child),
+        icon: "i-lucide-dot",
       }));
     }
 
@@ -31,7 +33,7 @@ const n2 = computed(() => {
         <UPageAside
           class="pb-0 lg:ms-0 lg:ps-0"
           :ui="{
-            container: 'min-h-full flex flex-col',
+            container: 'min-h-full flex flex-col pt-16',
           }"
         >
           <UContentNavigation
@@ -41,10 +43,10 @@ const n2 = computed(() => {
             class="content-navigation"
             variant="link"
             :collapsible="false"
-            :navigation="n2"
+            :navigation
             :ui="{
               linkLeadingIcon: 'size-4',
-              listWithChildren: 'ms-0 border-s-0',
+              listWithChildren: '-ms-1.5 border-s-0',
             }"
           />
 

@@ -251,9 +251,16 @@ export default defineAppConfig({
     },
     search: true,
     colorMode: true,
-    links: [] as Array<{
-      label: string;
-      icon?: string;
+    links: [
+      {
+        // label: "github",
+        to: "https://github.com/opensya/oruntime",
+        icon: "i-simple-icons-github",
+        target: "_blanck",
+      },
+    ] as Array<{
+      label?: string;
+      icon: string;
       to?: string;
       target?: string;
     }>,

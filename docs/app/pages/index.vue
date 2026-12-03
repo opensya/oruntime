@@ -29,7 +29,7 @@ definePageMeta({
 <template>
   <UPage v-if="page" :ui="{ center: 'max-w-3xl mx-auto' }">
     <UPageBody>
-      <ContentRenderer v-if="page" :value="page" />
+      <ContentRenderer v-if="page" :value="page" class="lg:mt-25" />
     </UPageBody>
 
     <!-- <ContentRenderer
