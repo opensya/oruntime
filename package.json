@@ -1,6 +1,6 @@
 {
   "name": "oruntime",
-  "version": "2.0.0",
+  "version": "0.26.0",
   "description": "Small runtime compatibility primitives for modern JavaScript runtimes.",
   "main": "./dist/core/index.js",
   "types": "./dist/core/index.d.ts",
@@ -14,10 +14,14 @@
     }
   },
   "scripts": {
-    "play:dev": "pnpm --filter playground dev",
     "build": "tsc -p tsconfig.build.json",
+    "changeset": "changeset",
+    "prepack": "pnpm build",
+    "release": "changeset publish",
     "typecheck": "tsc --noEmit",
-    "test": "tsc -p tsconfig.test.json && node --test .tmp/test/tests/*.test.js"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "version-packages": "changeset version"
   },
   "keywords": [
     "runtime",
@@ -29,6 +33,14 @@
   ],
   "author": "",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/opensya/oruntime.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -39,6 +51,7 @@
   "packageManager": "pnpm@12.14.0",
   "type": "module",
   "devDependencies": {
+    "@changesets/cli": "^3.1.0",
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.1",
@@ -49,7 +62,7 @@
     "eslint-plugin-vue": "^10.11.1",
     "globals": "^17.13.0",
     "typescript": "^7.0.2",
-    "typescript-eslint": "^8.71.2"
-  },
-  "dependencies": {}
+    "typescript-eslint": "^8.71.2",
+    "vitest": "^5.1.2"
+  }
 }
