@@ -42,7 +42,7 @@ const { header } = useAppConfig();
           </svg>
         </a>
 
-        <div class="bg-accented w-0.5 h-6"></div>
+        <div class="bg-accented w-0.5 h-6" />
 
         <NuxtLink
           :to="header?.to || '/'"

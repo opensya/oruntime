@@ -46,7 +46,7 @@ const headline = computed(() =>
   findPageHeadline(navigation?.value, page.value?.path),
 );
 
-defineOgImage("Docs", { title, description, headline: headline.value });
+defineOgImage("Docs.takumi", { title, description, headline: headline.value });
 
 // const links = computed(() => {
 //   const links = [];
@@ -67,7 +67,7 @@ defineOgImage("Docs", { title, description, headline: headline.value });
   <UPage
     v-if="page"
     :ui="{
-      center: 'lg:max-w-3xl mx-auto lg:mt-25',
+      center: 'lg:max-w-3xl mx-auto lg:mt-20',
       right: 'lg:mt-16',
     }"
   >
