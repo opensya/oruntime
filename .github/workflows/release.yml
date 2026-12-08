@@ -71,11 +71,12 @@ jobs:
         run: pnpm build
 
       - name: Create release pull request or publish to npm
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
-          version: pnpm version-packages
-          publish: pnpm release
-          commit: "chore: release"
-          title: "chore: release"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          version-script: pnpm version-packages
+          publish-script: pnpm release
+          commit-message: "chore: release"
+          pr-title: "chore: release"
+          create-github-releases: true
+          push-git-tags: true
