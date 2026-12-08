@@ -28,7 +28,7 @@ const navigation = computed(() => {
 
 <template>
   <UContainer class="max-w-full">
-    <UPage>
+    <UPage :ui="{ left: 'max-w-60 border-default' }">
       <template #left>
         <UPageAside
           class="pb-0 lg:ms-0 lg:ps-0"

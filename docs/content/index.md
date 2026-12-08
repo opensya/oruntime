@@ -1,14 +1,14 @@
 ---
-title: oruntime
+title: ORuntime
 description: A predictable compatibility layer for modern JavaScript runtimes.
 navigation: false
 ---
 
-# oruntime
+# ORuntime
 
 Write code around the capabilities it needs, not around the runtime that executes it.
 
-oruntime detects the current JavaScript environment and provides a typed,
+ORuntime detects the current JavaScript environment and provides a typed,
 consistent API for inspecting its capabilities, reading environment variables,
 accessing arguments, finding the current working directory, and using portable
 primitives for Fetch, timers, and URLs.
@@ -25,7 +25,7 @@ class: gap-3 mt-16
 ::u-page-card
 ---
 title: Get started
-description: Install oruntime, detect your runtime, and use your first adapter.
+description: Install ORuntime, detect your runtime, and use your first adapter.
 icon: i-lucide-rocket
 to: /getting-started
 spotlight: true
@@ -107,7 +107,7 @@ icon: i-lucide-info
 color: neutral
 variant: subtle
 ---
-oruntime does not reimplement file systems, paths, HTTP or WebSocket servers,
+ORuntime does not reimplement file systems, paths, HTTP or WebSocket servers,
 cryptography, or encoding. Those responsibilities remain with native APIs and
 specialized libraries. See the [project scope](/reference/scope) to understand
 these decisions.
