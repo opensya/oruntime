@@ -1,9 +1,9 @@
-# oruntime
+# ORuntime
 
 Small runtime compatibility primitives for JavaScript applications that run on
 Node.js, Bun, Deno, Cloudflare Workers, or in a browser.
 
-`oruntime` detects the current runtime, describes the APIs that are actually
+`ORuntime` detects the current runtime, describes the APIs that are actually
 available, and provides a small common interface for environment variables,
 command-line arguments, the current working directory, timers, URLs, and
 Fetch.
@@ -235,4 +235,4 @@ pnpm run build
 
 ## License
 
-ISC
+[MIT](./LICENSE)
