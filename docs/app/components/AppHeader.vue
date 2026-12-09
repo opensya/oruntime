@@ -14,7 +14,7 @@ const { header } = useAppConfig();
   >
     <template #left>
       <div class="flex items-center gap-3">
-        <a href="https://opensya.com" target="_blank">
+        <a href="https://opensya.com?utm_source=oruntime" target="_blank">
           <svg
             version="1.0"
             xmlns="http://www.w3.org/2000/svg"
