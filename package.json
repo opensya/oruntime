@@ -1,6 +1,6 @@
 {
   "name": "oruntime",
-  "version": "0.26.1",
+  "version": "0.27.0",
   "description": "Small runtime compatibility primitives for modern JavaScript runtimes.",
   "main": "./dist/cjs/index.cjs",
   "types": "./dist/cjs/index.d.cts",
