@@ -2,19 +2,21 @@
   "name": "oruntime",
   "version": "0.26.1",
   "description": "Small runtime compatibility primitives for modern JavaScript runtimes.",
-  "main": "./dist/core/index.js",
-  "types": "./dist/core/index.d.ts",
+  "main": "./dist/cjs/index.cjs",
+  "types": "./dist/cjs/index.d.cts",
   "files": [
     "dist"
   ],
   "exports": {
     ".": {
-      "types": "./dist/core/index.d.ts",
-      "import": "./dist/core/index.js"
-    }
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.cjs"
+    },
+    "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsdown",
+    "prepublishOnly": "pnpm run build",
     "changeset": "changeset",
     "prepack": "pnpm build",
     "release": "changeset publish",
@@ -61,8 +63,10 @@
     "eslint": "^10.13.0",
     "eslint-plugin-vue": "^10.11.1",
     "globals": "^17.13.0",
+    "tsdown": "^0.23.9",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.71.2",
     "vitest": "^5.1.2"
-  }
+  },
+  "module": "./dist/esm/index.js"
 }
